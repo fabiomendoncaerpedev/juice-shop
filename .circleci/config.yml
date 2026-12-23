@@ -10,7 +10,7 @@ jobs:
   build:
 
     docker:
-      - image: cimg/node:24.11.1
+      - image: cimg/node:24.24.0
 
     steps:
       - checkout
@@ -28,7 +28,7 @@ jobs:
   test:
 
     docker:
-      - image: cimg/node:24.11.1-browsers
+      - image: cimg/node:24.24.0-browsers
 
     steps:
       - attach_workspace:
